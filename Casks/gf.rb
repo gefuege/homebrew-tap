@@ -1,6 +1,6 @@
 cask "gf" do
-  version "0.1.6166"
-  sha256 "cf8b5aed16aacab06b13111d129ba31bf275e74550bee2e973c36d5aa065d175"
+  version "0.1.6226"
+  sha256 "687f4e0b4a3d743f1e07ba2e1236a696c33c0106f8bac03c84bd936f4f49a1a5"
 
   url "https://github.com/gefuege/gf/releases/download/gf-v#{version}/gf-#{version}-aarch64-apple-darwin.dmg"
   name "gf"
